@@ -21,7 +21,7 @@ numerical simulations, and reproducible experiments.
 
 ## Tools
 
-Python, NumPy, Matplotlib, and Jupyter Notebook.
+Python, NumPy, Qiskit, Matplotlib, and Jupyter Notebook.
 
 ## Status
 
